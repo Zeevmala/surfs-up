@@ -1,0 +1,128 @@
+/* Surf's Up theme: generated from design/tokens/surf.tokens.json by design/scripts/build-surf.mjs. Do not edit. */
+
+:root,
+[data-theme="light"] {
+  --surf-depth-1: #d4f5ec;
+  --surf-depth-2: #a6e6dc;
+  --surf-depth-3: #72d3d6;
+  --surf-depth-4: #4dbfd4;
+  --surf-depth-5: #2c97c9;
+  --surf-depth-6: #2176b5;
+  --surf-depth-7: #1b5b9e;
+  --surf-depth-8: #174584;
+  --surf-depth-9: #122f66;
+  --surf-map-land: #f2e3ca;
+  --surf-map-lake: #bfe6ea;
+  --surf-map-ice: #fdfcf9;
+  --surf-map-greenspace: #dde3c4;
+  --surf-map-sand: #f7e3b5;
+  --surf-map-built: #e6dac4;
+  --surf-map-road: #fffdf8;
+  --surf-map-road-casing: #d6c8ae;
+  --surf-map-boundary: #9c8a76;
+  --surf-map-coast: #2f7f99;
+  --surf-map-label: #1f2d3a;
+  --surf-map-label-muted: #5b5347;
+  --surf-map-label-halo: #fbf6ec;
+  --surf-map-label-water: #ffffff;
+  --surf-map-label-water-halo: #1f6fa8;
+  --surf-map-shade: #22344f;
+  --surf-map-light: #ffffff;
+  --surf-map-space: #eef3f2;
+  --surf-map-atmosphere: #bfe3ee;
+  --surf-data-reef: #d4326a;
+  --surf-data-point: #5a2a9c;
+  --surf-data-beach: #855000;
+  --surf-data-rivermouth: #14213d;
+  --surf-data-casing: #ffffff;
+  --surf-data-rim: #14213d;
+  --surf-data-selection: #101820;
+  --surf-data-swell: #ffffff;
+  --surf-data-swell-line: #14213d;
+  --surf-data-dim: #8a94a0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surf-depth-1: #63dccd;
+    --surf-depth-2: #48c9c2;
+    --surf-depth-3: #2fb0b8;
+    --surf-depth-4: #1f9db5;
+    --surf-depth-5: #166f98;
+    --surf-depth-6: #124f7a;
+    --surf-depth-7: #0f3a61;
+    --surf-depth-8: #0c2a4a;
+    --surf-depth-9: #081a33;
+    --surf-map-land: #1d232b;
+    --surf-map-lake: #1c5a70;
+    --surf-map-ice: #2a323c;
+    --surf-map-greenspace: #182420;
+    --surf-map-sand: #3a3324;
+    --surf-map-built: #1e252d;
+    --surf-map-road: #2f3841;
+    --surf-map-road-casing: #0f1419;
+    --surf-map-boundary: #5e6873;
+    --surf-map-coast: #9ff5e4;
+    --surf-map-label: #eef3f6;
+    --surf-map-label-muted: #a9b3bd;
+    --surf-map-label-halo: #12161c;
+    --surf-map-label-water: #e2f4fa;
+    --surf-map-label-water-halo: #0c2a4a;
+    --surf-map-shade: #02060c;
+    --surf-map-light: #b9fff2;
+    --surf-map-space: #070b11;
+    --surf-map-atmosphere: #1f9db5;
+    --surf-data-reef: #ff8266;
+    --surf-data-point: #c58bff;
+    --surf-data-beach: #ffd166;
+    --surf-data-rivermouth: #f4f7fa;
+    --surf-data-casing: #0b1118;
+    --surf-data-rim: #d9fff8;
+    --surf-data-selection: #ffffff;
+    --surf-data-swell: #b9fff2;
+    --surf-data-swell-line: #f4f7fa;
+    --surf-data-dim: #5e6873;
+  }
+}
+
+[data-theme="dark"] {
+  --surf-depth-1: #63dccd;
+  --surf-depth-2: #48c9c2;
+  --surf-depth-3: #2fb0b8;
+  --surf-depth-4: #1f9db5;
+  --surf-depth-5: #166f98;
+  --surf-depth-6: #124f7a;
+  --surf-depth-7: #0f3a61;
+  --surf-depth-8: #0c2a4a;
+  --surf-depth-9: #081a33;
+  --surf-map-land: #1d232b;
+  --surf-map-lake: #1c5a70;
+  --surf-map-ice: #2a323c;
+  --surf-map-greenspace: #182420;
+  --surf-map-sand: #3a3324;
+  --surf-map-built: #1e252d;
+  --surf-map-road: #2f3841;
+  --surf-map-road-casing: #0f1419;
+  --surf-map-boundary: #5e6873;
+  --surf-map-coast: #9ff5e4;
+  --surf-map-label: #eef3f6;
+  --surf-map-label-muted: #a9b3bd;
+  --surf-map-label-halo: #12161c;
+  --surf-map-label-water: #e2f4fa;
+  --surf-map-label-water-halo: #0c2a4a;
+  --surf-map-shade: #02060c;
+  --surf-map-light: #b9fff2;
+  --surf-map-space: #070b11;
+  --surf-map-atmosphere: #1f9db5;
+  --surf-data-reef: #ff8266;
+  --surf-data-point: #c58bff;
+  --surf-data-beach: #ffd166;
+  --surf-data-rivermouth: #f4f7fa;
+  --surf-data-casing: #0b1118;
+  --surf-data-rim: #d9fff8;
+  --surf-data-selection: #ffffff;
+  --surf-data-swell: #b9fff2;
+  --surf-data-swell-line: #f4f7fa;
+  --surf-data-dim: #5e6873;
+}
+
