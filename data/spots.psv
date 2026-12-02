@@ -1,0 +1,137 @@
+# Surf's Up gazetteer source. One break per line, pipe-separated:
+# id|name|place|country|region|lat|lon|type|dir|swell|months|level|tier|note
+# lat, lon: WGS84 decimal degrees (EPSG:4326), latitude first here; the build writes GeoJSON as [lon, lat].
+# type: reef | point | beach | rivermouth.  dir: L | R | LR.  swell: 16-point compass, the direction the best swell comes FROM.
+# months: best season as first-last month, wrapping the year (11-3 = November to March).
+# level: 1 all levels, 2 intermediate, 3 advanced, 4 expert.  tier: 1 legendary, 2 classic, 3 notable.
+pipeline|Banzai Pipeline|North Shore, Oʻahu, Hawaiʻi|United States|pacific|21.6650|-158.0530|reef|LR|NW|11-3|4|1|A left and the Backdoor right that throw over a shallow lava reef a short paddle from the sand.
+sunset-beach|Sunset Beach|North Shore, Oʻahu, Hawaiʻi|United States|pacific|21.6790|-158.0410|reef|R|NW|11-3|4|2|A wide, shifting right over deep reef that holds the biggest paddle-in days of the North Shore season.
+waimea-bay|Waimea Bay|North Shore, Oʻahu, Hawaiʻi|United States|pacific|21.6420|-158.0660|reef|R|NW|11-2|4|1|Where big-wave surfing began: a heavy right that only starts to break when the swell is very large.
+haleiwa|Haleʻiwa|North Shore, Oʻahu, Hawaiʻi|United States|pacific|21.5950|-158.1090|reef|R|NW|10-4|3|3|A fast right beside the harbour with a strong rip, and the first stop of the North Shore contest season.
+waikiki|Waikīkī|Honolulu, Oʻahu, Hawaiʻi|United States|pacific|21.2720|-157.8270|reef|LR|S|5-9|1|1|Long, gentle reef rollers under Diamond Head, the home of modern surfing and of Duke Kahanamoku.
+peahi|Peʻahi (Jaws)|Maui, Hawaiʻi|United States|pacific|20.9420|-156.2980|reef|LR|NNW|11-3|4|1|Maui's deep-water giant, first ridden by tow-in and now paddled on the largest winter swells.
+honolua-bay|Honolua Bay|Maui, Hawaiʻi|United States|pacific|21.0140|-156.6390|point|R|N|11-3|3|2|A long, hollow right that wraps into a sheltered bay below red cliffs.
+hanalei|Hanalei Bay|Kauaʻi, Hawaiʻi|United States|pacific|22.2130|-159.5010|point|R|NW|11-3|3|2|A long right along the reef point of a wide crescent bay backed by mountains.
+teahupoo|Teahupoʻo|Tahiti|French Polynesia|pacific|-17.8670|-149.2560|reef|L|SW|4-10|4|1|A short, very thick left that folds below sea level onto a shallow reef pass.
+cloudbreak|Cloudbreak|Tavarua, Mamanuca Islands|Fiji|pacific|-17.8860|177.1880|reef|L|SW|4-10|4|1|A long, fast left on an open-ocean reef that gets hollower and shallower as it runs.
+restaurants|Restaurants|Tavarua, Mamanuca Islands|Fiji|pacific|-17.8570|177.2010|reef|L|SW|4-10|3|2|A mechanical left that peels along the edge of the island's reef.
+mavericks|Mavericks|Half Moon Bay, California|United States|north-america|37.4950|-122.4970|reef|R|WNW|11-3|4|1|A cold, heavy right over a rock reef half a mile offshore of Pillar Point.
+steamer-lane|Steamer Lane|Santa Cruz, California|United States|north-america|36.9515|-122.0260|point|R|WNW|10-3|3|2|A set of right peaks below the lighthouse cliff, watched from the railings above.
+rincon|Rincon Point|Carpinteria, California|United States|north-america|34.3735|-119.4770|point|R|W|11-3|2|1|The "Queen of the Coast": a long cobblestone right that links three sections on a winter swell.
+malibu|Malibu (Surfrider Beach)|Malibu, California|United States|north-america|34.0320|-118.6790|point|R|S|5-10|2|1|First Point's long, even right shaped Californian longboard culture.
+trestles|Lower Trestles|San Clemente, California|United States|north-america|33.3820|-117.5890|point|LR|SSW|5-10|3|1|A cobblestone peak with a long right and a shorter left, used as a high-performance contest wave.
+huntington|Huntington Beach Pier|Huntington Beach, California|United States|north-america|33.6550|-118.0050|beach|LR|SW|7-11|2|2|Consistent sandbar peaks on both sides of the pier in "Surf City".
+blacks|Black's Beach|La Jolla, California|United States|north-america|32.8790|-117.2530|beach|LR|WNW|10-3|3|2|A submarine canyon focuses swell into powerful beach-break peaks below tall cliffs.
+ocean-beach-sf|Ocean Beach|San Francisco, California|United States|north-america|37.7600|-122.5130|beach|LR|WNW|9-12|4|2|Miles of strong, shifting sandbar peaks with a hard paddle out in cold water.
+tofino|Cox Bay|Tofino, British Columbia|Canada|north-america|49.1010|-125.8760|beach|LR|W|9-11|2|3|The most consistent beach break on Vancouver Island, between forested headlands.
+cape-hatteras|Cape Hatteras Lighthouse|Buxton, North Carolina|United States|north-america|35.2520|-75.5250|beach|LR|ENE|8-11|2|2|The Outer Banks reach into the Atlantic and catch hurricane and winter swells from both sides.
+sebastian-inlet|Sebastian Inlet|Florida|United States|north-america|27.8610|-80.4460|beach|R|NE|9-3|2|3|A wedging peak beside the inlet jetty that trained a generation of Florida surfers.
+ditch-plains|Ditch Plains|Montauk, New York|United States|north-america|41.0390|-71.9170|point|LR|SE|8-11|1|3|Soft, long rides over cobblestones near the eastern tip of Long Island.
+lawrencetown|Lawrencetown Point|Nova Scotia|Canada|north-america|44.6430|-63.3440|point|R|S|9-11|2|3|A right point that lights up on autumn hurricane swells in cold Atlantic water.
+todos-santos|Killers|Isla Todos Santos, Baja California|Mexico|north-america|31.8120|-116.8080|reef|R|NW|11-3|4|2|A big-wave right off an island outside Ensenada that magnifies winter swell.
+scorpion-bay|Scorpion Bay|San Juanico, Baja California Sur|Mexico|north-america|26.2430|-112.4770|point|R|S|5-9|1|2|A chain of right points in the desert; on a strong south swell the rides join up for hundreds of metres.
+puerto-escondido|Playa Zicatela|Puerto Escondido, Oaxaca|Mexico|north-america|15.8540|-97.0560|beach|LR|SSW|4-10|4|1|The "Mexican Pipeline": very heavy sandbar tubes fed by a deep offshore trench.
+barra-de-la-cruz|Barra de la Cruz|Oaxaca|Mexico|north-america|15.8280|-95.9690|point|R|S|5-9|3|2|A sand-bottomed right point that runs fast and hollow along the beach.
+pascuales|Boca de Pascuales|Colima|Mexico|north-america|18.8570|-103.9620|rivermouth|LR|SW|4-10|4|3|Thick, fast tubes over black sand at a river mouth.
+punta-roca|Punta Roca|La Libertad|El Salvador|central-america|13.4850|-89.3270|point|R|SSW|3-10|3|1|A long, fast right over cobblestones beside the town pier.
+el-sunzal|El Sunzal|El Tunco, La Libertad|El Salvador|central-america|13.4950|-89.3930|point|R|SSW|3-10|1|3|A slow, forgiving right over deep rock that breaks through most of the year.
+popoyo|Popoyo|Tola, Rivas|Nicaragua|central-america|11.4590|-86.1230|reef|LR|SW|4-10|2|2|An A-frame over a rock shelf, groomed by offshore wind blowing across Lake Nicaragua.
+witchs-rock|Witch's Rock (Roca Bruja)|Playa Naranjo, Guanacaste|Costa Rica|central-america|10.7990|-85.6835|beach|LR|SW|12-4|2|2|Beach-break peaks in a national park, facing a sea stack and brushed by dry-season offshore wind.
+pavones|Pavones|Golfo Dulce, Puntarenas|Costa Rica|central-america|8.3920|-83.1370|point|L|SW|4-10|2|1|One of the longest lefts in the world when a large south-west swell reaches the gulf.
+playa-hermosa-cr|Playa Hermosa|Jacó, Puntarenas|Costa Rica|central-america|9.5570|-84.5830|beach|LR|SW|4-10|3|3|A long black-sand beach of strong, hollow peaks.
+salsa-brava|Salsa Brava|Puerto Viejo de Talamanca, Limón|Costa Rica|central-america|9.6600|-82.7540|reef|R|NE|12-3|4|2|The Caribbean coast's heavy right over shallow coral.
+santa-catalina|Santa Catalina|Veraguas|Panama|central-america|7.6270|-81.2530|point|LR|SW|4-10|3|2|A powerful right, with a shorter left, over a volcanic rock shelf.
+tres-palmas|Tres Palmas|Rincón|Puerto Rico|central-america|18.3480|-67.2640|reef|R|NNW|11-3|4|2|The Caribbean's big-wave right, breaking far out over reef on the largest winter swells.
+soup-bowl|Soup Bowl|Bathsheba|Barbados|central-america|13.2140|-59.5230|reef|R|NNE|10-3|3|1|A thick, bowling right on the island's Atlantic coast.
+chicama|Chicama|Puerto Malabrigo, La Libertad|Peru|south-america|-7.7060|-79.4510|point|L|SW|4-10|2|1|Often called the longest left in the world: four linked sections along a desert headland.
+pacasmayo|Pacasmayo (El Faro)|La Libertad|Peru|south-america|-7.4150|-79.5900|point|L|SW|4-10|2|3|A long, strong left below the lighthouse that holds more size than Chicama.
+cabo-blanco|Cabo Blanco|Piura|Peru|south-america|-4.2500|-81.2310|reef|L|NW|11-2|4|2|A short, very hollow left over shallow rock that needs a north-west swell.
+pico-alto|Pico Alto|Punta Hermosa, Lima|Peru|south-america|-12.3360|-76.8300|reef|R|SW|4-10|4|2|Peru's big-wave peak, breaking far offshore over deep reef.
+montanita|Montañita (La Punta)|Santa Elena|Ecuador|south-america|-1.8190|-80.7600|point|R|NW|12-4|2|3|A right off the point at the north end of a long beach.
+punta-de-lobos|Punta de Lobos|Pichilemu, O'Higgins|Chile|south-america|-34.4270|-72.0440|point|L|SW|3-10|3|1|A cold, long left that starts beside two sea stacks and holds very large swell.
+el-gringo|El Gringo|Arica|Chile|south-america|-18.4780|-70.3310|reef|LR|SW|4-10|4|2|A shallow, dangerous A-frame over urchin-covered rock on the former Isla Alacrán.
+joaquina|Praia da Joaquina|Florianópolis, Santa Catarina|Brazil|south-america|-27.6290|-48.4490|beach|LR|SSE|4-10|2|2|Consistent, strong beach-break lefts beside granite boulders and dunes.
+itauna|Praia de Itaúna|Saquarema, Rio de Janeiro|Brazil|south-america|-22.9370|-42.4830|beach|LR|S|4-10|3|2|Brazil's contest beach: powerful peaks beside a rock headland.
+cacimba-do-padre|Cacimba do Padre|Fernando de Noronha|Brazil|south-america|-3.8497|-32.4406|beach|LR|N|12-3|3|2|Heavy sandbar tubes on an offshore archipelago, facing two rock pinnacles.
+nazare|Praia do Norte|Nazaré|Portugal|europe|39.6120|-9.0850|beach|LR|WNW|10-3|4|1|A submarine canyon over 200 km long focuses Atlantic swell into the largest waves ever surfed.
+supertubos|Supertubos|Peniche|Portugal|europe|39.3440|-9.3630|beach|LR|W|9-4|3|1|Fast, heavy sandbar tubes often called the European Pipeline.
+ribeira-dilhas|Ribeira d'Ilhas|Ericeira|Portugal|europe|38.9880|-9.4190|point|R|NW|9-4|2|1|A long right in a natural amphitheatre, at the centre of Europe's only World Surfing Reserve.
+coxos|Coxos|Ericeira|Portugal|europe|39.0010|-9.4270|point|R|NW|9-4|4|2|A fast, hollow right over a rock shelf.
+carcavelos|Carcavelos|Cascais, Lisbon|Portugal|europe|38.6790|-9.3360|beach|LR|W|10-3|2|3|Lisbon's city beach, with hollow peaks on winter swell.
+jardim-do-mar|Jardim do Mar|Madeira|Portugal|europe|32.7370|-17.2130|point|R|NW|10-3|4|2|A powerful right that wraps a boulder point below a cliff village.
+mundaka|Mundaka|Urdaibai, Basque Country|Spain|europe|43.4090|-2.6970|rivermouth|L|NW|10-3|3|1|Europe's best left: a long, hollow wave over the sandbar of the Oka river mouth.
+rodiles|Rodiles|Villaviciosa, Asturias|Spain|europe|43.5330|-5.3830|rivermouth|L|NW|10-3|3|3|A river-mouth left that resembles Mundaka when the sandbar is in shape.
+el-quemao|El Quemao|La Santa, Lanzarote, Canary Islands|Spain|europe|29.1090|-13.6656|reef|L|NW|10-3|4|2|A very hollow left over shallow lava in front of the village harbour.
+el-confital|El Confital|Las Palmas de Gran Canaria, Canary Islands|Spain|europe|28.1580|-15.4380|reef|R|NNW|10-3|4|3|A fast, shallow right on the edge of the city.
+la-graviere|La Gravière|Hossegor, Landes|France|europe|43.6705|-1.4420|beach|LR|WNW|9-11|4|1|A deep offshore canyon delivers heavy tubes that break close to the sand.
+cote-des-basques|Côte des Basques|Biarritz|France|europe|43.4780|-1.5680|beach|LR|NW|5-10|1|2|Gentle longboard waves below the cliffs where surfing arrived in Europe in the 1950s.
+la-torche|La Torche|Finistère, Brittany|France|europe|47.8370|-4.3520|beach|LR|W|9-11|2|3|Brittany's most consistent beach break, beside a granite headland.
+fistral|Fistral Beach|Newquay, Cornwall|United Kingdom|europe|50.4170|-5.1000|beach|LR|W|9-11|1|2|The centre of British surfing, with peaks along a west-facing beach.
+thurso-east|Thurso East|Caithness, Scotland|United Kingdom|europe|58.5990|-3.5110|reef|R|NW|9-12|3|2|A long, hollow right over a flat slab reef in peat-brown water.
+bundoran|The Peak|Bundoran, County Donegal|Ireland|europe|54.4810|-8.2830|reef|LR|NW|9-11|3|2|An A-frame over flat reef in the middle of town, with a long hollow left.
+mullaghmore|Mullaghmore Head|County Sligo|Ireland|europe|54.4690|-8.4650|reef|L|WNW|10-3|4|2|Ireland's big-wave left, a thick slab that breaks in the largest Atlantic storms.
+unstad|Unstad|Lofoten|Norway|europe|68.2680|13.5850|beach|LR|NW|9-4|2|2|Arctic surf in a bay ringed by mountains, north of the polar circle.
+klitmoller|Klitmøller|Thy, North Jutland|Denmark|europe|57.0420|8.4950|beach|LR|W|9-11|2|3|The centre of "Cold Hawaii", a run of North Sea breaks along the Thy coast.
+thorli|Þorlákshöfn|Southern Region|Iceland|europe|63.8480|-21.3570|point|R|SSW|10-3|3|3|A right point over lava boulders on Iceland's south coast.
+capo-mannu|Capo Mannu|Sinis Peninsula, Sardinia|Italy|europe|40.0360|8.3780|point|R|NW|10-3|3|3|The most consistent wave in the Mediterranean, fed by mistral wind swell.
+hilton-beach|Hilton Beach|Tel Aviv|Israel|europe|32.0890|34.7670|beach|LR|W|11-3|2|3|Peaks beside the breakwater at the centre of Israeli surfing.
+bat-galim|Bat Galim|Haifa|Israel|europe|32.8330|34.9770|reef|LR|NW|11-3|3|3|A reef peak off Haifa's promenade that works on winter storm swell.
+anchor-point|Anchor Point|Taghazout, Souss-Massa|Morocco|africa|30.5450|-9.7260|point|R|NW|10-3|3|1|A long right that peels past the old anchor works; North Africa's best-known wave.
+killer-point|Killer Point|Taghazout, Souss-Massa|Morocco|africa|30.5580|-9.7450|point|R|NW|10-3|3|3|A powerful right below cliffs, north of Taghazout.
+safi|Safi (Ras Lafaa)|Safi|Morocco|africa|32.3200|-9.2580|point|R|NW|11-2|4|2|A long, very fast right tube that needs a large winter swell.
+ngor-right|Ngor Right|Dakar|Senegal|africa|14.7560|-17.5160|reef|R|NW|11-3|2|2|A right off Ngor Island, filmed for The Endless Summer in 1964.
+ouakam|Ouakam|Dakar|Senegal|africa|14.7250|-17.4930|reef|LR|NW|11-3|3|3|A hollow peak in a bay below a mosque on the Cap-Vert peninsula.
+ponta-preta|Ponta Preta|Sal|Cabo Verde|africa|16.6040|-22.9290|point|R|NW|11-3|4|3|A long, fast right over rock on the island's south-west corner.
+robertsport|Robertsport|Grand Cape Mount|Liberia|africa|6.7470|-11.3800|point|L|SW|5-9|2|3|A series of left points along a forested cape.
+skeleton-bay|Skeleton Bay (Donkey Bay)|Walvis Bay|Namibia|africa|-22.8950|14.4290|point|L|SW|5-9|4|1|A left tube that runs for over a kilometre along a desert sand spit.
+dungeons|Dungeons|Hout Bay, Cape Town|South Africa|africa|-34.0680|18.3380|reef|R|SW|5-9|4|2|A cold big-wave right off the Sentinel, reached by boat.
+muizenberg|Muizenberg (Surfer's Corner)|Cape Town|South Africa|africa|-34.1080|18.4700|beach|LR|SSE|4-9|1|2|Slow, rolling waves in False Bay where South African surfing started.
+j-bay|Supertubes|Jeffreys Bay, Eastern Cape|South Africa|africa|-34.0320|24.9320|point|R|SW|5-9|3|1|Widely held to be the best right point in the world: fast, long and evenly shaped.
+new-pier|New Pier|Durban, KwaZulu-Natal|South Africa|africa|-29.8530|31.0410|beach|LR|SSE|4-9|2|2|Wedging peaks beside the city piers in warm Indian Ocean water.
+ponta-do-ouro|Ponta do Ouro|Maputo Province|Mozambique|africa|-26.8440|32.8960|point|R|SSE|5-9|2|3|A long right that wraps a sand-bottomed point near the South African border.
+tofinho|Tofinho|Inhambane|Mozambique|africa|-23.8720|35.5530|point|R|SSE|5-9|2|3|A right over a rock ledge beside the beaches of Tofo.
+pasta-point|Pasta Point|North Malé Atoll|Maldives|indian-ocean|4.3158|73.5925|reef|L|SSE|3-10|2|2|An even, long left on the corner of a resort island.
+cokes|Cokes|Thulusdhoo, North Malé Atoll|Maldives|indian-ocean|4.3740|73.6530|reef|R|SE|4-10|4|2|The heaviest wave in the atoll: a hollow right over shallow reef.
+arugam-bay|Arugam Bay|Pottuvil, Eastern Province|Sri Lanka|indian-ocean|6.8400|81.8370|point|R|SSE|5-9|1|1|A long right over sand and reef, the centre of east-coast surfing.
+hikkaduwa|Hikkaduwa|Southern Province|Sri Lanka|indian-ocean|6.1370|80.0990|reef|LR|SW|11-4|1|3|A reef peak on the south-west coast that works in the opposite season to Arugam Bay.
+covelong|Covelong Point|Kovalam, Tamil Nadu|India|indian-ocean|12.7900|80.2540|point|R|SE|6-9|2|3|A right off a fishing village south of Chennai, home of India's surf festival.
+st-leu|Saint-Leu|Réunion|France|indian-ocean|-21.1660|55.2830|reef|L|SW|4-10|4|2|A long, fast left over coral on the island's west coast.
+tamarin-bay|Tamarin Bay|Rivière Noire|Mauritius|indian-ocean|-20.3250|57.3740|reef|L|SW|5-9|3|2|A long left that became famous in the 1970s film Forgotten Island of Santosha.
+uluwatu|Uluwatu|Bukit Peninsula, Bali|Indonesia|asia|-8.8150|115.0880|reef|L|SW|4-10|3|1|Several left sections below a cliff temple, entered through a sea cave.
+padang-padang|Padang Padang|Bukit Peninsula, Bali|Indonesia|asia|-8.8110|115.1030|reef|L|SW|5-9|4|1|A short, perfect left tube over very shallow reef, known as the Balinese Pipeline.
+bingin|Bingin|Bukit Peninsula, Bali|Indonesia|asia|-8.8050|115.1130|reef|L|SW|4-10|3|3|A short, mechanical left tube below a cliff of warungs.
+kuta-beach|Kuta Beach|Bali|Indonesia|asia|-8.7180|115.1680|beach|LR|SW|4-10|1|2|Sand-bottomed peaks where surfing in Bali began.
+canggu|Echo Beach|Canggu, Bali|Indonesia|asia|-8.6550|115.1250|reef|LR|SW|4-10|2|3|Rock-reef peaks in front of Canggu's black-sand beaches.
+keramas|Keramas|Gianyar, Bali|Indonesia|asia|-8.5970|115.3400|reef|R|SSW|11-3|3|2|A hollow right on Bali's east coast, at its best in the wet season.
+g-land|G-Land (Plengkung)|Alas Purwo, East Java|Indonesia|asia|-8.7270|114.3690|reef|L|SW|4-10|4|1|A very long left along a jungle reef, with sections from Kongs to Speedies.
+desert-point|Desert Point|Bangko-Bangko, Lombok|Indonesia|asia|-8.7480|115.8250|reef|L|SW|5-9|4|1|One of the longest left tubes on Earth, breaking only on large swell and low tide.
+lakey-peak|Lakey Peak|Hu'u, Sumbawa|Indonesia|asia|-8.8140|118.3780|reef|LR|SW|4-10|3|2|An A-frame with a hollow left and right in front of a lookout tower.
+occys-left|Occy's Left|Nihiwatu, Sumba|Indonesia|asia|-9.7790|119.3740|reef|L|SW|4-10|3|3|A strong left in front of a resort that limits the number of surfers.
+t-land|T-Land|Nemberala, Rote|Indonesia|asia|-10.8850|122.8260|reef|L|SW|5-9|2|3|A long, forgiving left near the southern end of the archipelago.
+lagundri|Lagundri Bay (The Point)|Sorake, Nias|Indonesia|asia|0.5720|97.7330|reef|R|SW|5-9|3|1|A flawless right tube; the reef was lifted by the 2005 earthquake and now breaks hollower.
+lances-right|Lance's Right (HT's)|Katiet, Sipora, Mentawai Islands|Indonesia|asia|-2.3790|99.8555|reef|R|SW|4-10|4|1|The Mentawais' best-known right, a tube that ends over a shallow shelf called the surgeon's table.
+macaronis|Macaronis|Pagai Utara, Mentawai Islands|Indonesia|asia|-2.7790|99.9980|reef|L|SW|4-10|3|1|A left so even it is called the most high-performance wave in the world.
+cloud-9|Cloud 9|General Luna, Siargao|Philippines|asia|9.8130|126.1650|reef|R|ENE|8-11|3|1|A thick right tube over shallow reef, watched from a wooden boardwalk and tower.
+tsurigasaki|Tsurigasaki (Shidashita)|Ichinomiya, Chiba|Japan|asia|35.3352|140.3960|beach|LR|ESE|8-10|2|2|The beach break that hosted surfing's Olympic debut in 2021.
+kaifu|Kaifu|Kaiyo, Tokushima|Japan|asia|33.5990|134.3550|rivermouth|R|SSE|8-10|4|3|A river-mouth right that turns world-class on typhoon swell.
+jinzun|Jinzun Harbour|Donghe, Taitung|Taiwan|asia|22.9540|121.2930|beach|LR|NE|11-3|3|3|A sand and cobble break below coastal mountains, host of the Taiwan Open.
+riyue-bay|Riyue Bay|Wanning, Hainan|China|asia|18.6270|110.2130|point|L|ENE|11-3|1|3|A long left point in a tropical bay, the centre of surfing in China.
+snapper-rocks|Snapper Rocks (Superbank)|Coolangatta, Queensland|Australia|oceania|-28.1620|153.5500|point|R|ESE|1-6|3|1|The start of the Superbank: a sand point that can link rides to Kirra, well over a kilometre away.
+kirra|Kirra|Coolangatta, Queensland|Australia|oceania|-28.1660|153.5230|point|R|E|1-6|4|1|A fast, grinding right tube over sand beside the groyne.
+burleigh-heads|Burleigh Heads|Gold Coast, Queensland|Australia|oceania|-28.0890|153.4560|point|R|ESE|1-6|3|2|Hollow rights along a boulder-lined headland below a national park.
+noosa|Noosa Heads (First Point)|Sunshine Coast, Queensland|Australia|oceania|-26.3850|153.0910|point|R|ENE|1-5|1|1|A chain of soft right points through a national park; a longboarder's ideal.
+the-pass|The Pass|Byron Bay, New South Wales|Australia|oceania|-28.6360|153.6260|point|R|E|1-6|1|2|A long, easy right over sand from the rock at Cape Byron's lee.
+lennox-head|Lennox Point|Lennox Head, New South Wales|Australia|oceania|-28.8070|153.6030|point|R|SSE|3-8|3|2|A long, powerful right over boulders with a difficult jump-off from the rocks.
+angourie|Angourie Point|Yamba, New South Wales|Australia|oceania|-29.4790|153.3670|point|R|SE|3-8|3|2|A right over a rock shelf inside Australia's first surfing reserve.
+crescent-head|Crescent Head|Mid North Coast, New South Wales|Australia|oceania|-31.1880|152.9800|point|R|ENE|1-6|1|3|A long, gentle right point and a national surfing reserve.
+north-narrabeen|North Narrabeen|Sydney, New South Wales|Australia|oceania|-33.7040|151.3090|beach|LR|E|3-9|3|2|A lagoon-mouth sandbar with a long left, one of Australia's most consistent beach breaks.
+bondi|Bondi Beach|Sydney, New South Wales|Australia|oceania|-33.8920|151.2780|beach|LR|S|3-9|1|2|Australia's best-known city beach, a south-facing crescent of sandbar peaks.
+bells-beach|Bells Beach|Torquay, Victoria|Australia|oceania|-38.3710|144.2810|reef|R|SW|3-10|3|1|A wide right below ochre cliffs, home of the longest-running professional surf contest.
+shipstern-bluff|Shipstern Bluff|Tasman Peninsula, Tasmania|Australia|oceania|-43.2130|147.7510|reef|R|SW|4-10|4|2|A slab with steps in its face that breaks under a remote cliff.
+margaret-river|Surfers Point (Main Break)|Prevelly, Western Australia|Australia|oceania|-33.9760|114.9830|reef|LR|SW|3-10|4|1|A powerful open-ocean peak with a long left, exposed to every Indian Ocean swell.
+gnaraloo|Tombstones|Gnaraloo, Western Australia|Australia|oceania|-23.8836|113.4840|reef|L|SW|5-9|4|2|A long, hollow left off a desert sheep station.
+cactus|Cactus Beach|Penong, South Australia|Australia|oceania|-32.0850|132.9900|reef|LR|SW|3-10|3|3|Left and right reefs off Point Sinclair, on the edge of the Nullarbor.
+raglan|Manu Bay|Raglan, Waikato|New Zealand|oceania|-37.8205|174.8130|point|L|SW|3-10|2|1|One of three left points west of Raglan, seen in The Endless Summer.
+piha|Piha|Auckland|New Zealand|oceania|-36.9540|174.4670|beach|LR|SW|3-10|3|2|A black-sand beach of strong peaks on both sides of Lion Rock.
+shipwreck-bay|Shipwreck Bay|Ahipara, Northland|New Zealand|oceania|-35.1780|173.1100|point|L|SW|3-9|2|3|A set of left points at the southern end of Ninety Mile Beach.
+wainui|Wainui Beach|Gisborne|New Zealand|oceania|-38.6900|178.0750|beach|LR|E|1-12|2|3|Hollow sandbar peaks near the first city in the world to see the sun.

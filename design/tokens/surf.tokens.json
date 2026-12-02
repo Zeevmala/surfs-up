@@ -1,0 +1,78 @@
+{
+  "$description": "Surf's Up project theme. Extends Cartowolf with a bathymetric basemap flavor and a break-type palette. Cartowolf interface tokens are used unchanged. Edit here, then run `npm run build:design`.",
+  "depth-stops-m": [0, -12, -50, -200, -1000, -2500, -4000, -6000, -9000],
+  "light": {
+    "$description": "Lagoon: sun-bleached land, turquoise shelf, cobalt abyss.",
+    "depth": ["#d4f5ec", "#a6e6dc", "#72d3d6", "#4dbfd4", "#2c97c9", "#2176b5", "#1b5b9e", "#174584", "#122f66"],
+    "map": {
+      "land": "#f2e3ca",
+      "lake": "#bfe6ea",
+      "ice": "#fdfcf9",
+      "greenspace": "#dde3c4",
+      "sand": "#f7e3b5",
+      "built": "#e6dac4",
+      "road": "#fffdf8",
+      "road-casing": "#d6c8ae",
+      "boundary": "#9c8a76",
+      "coast": "#2f7f99",
+      "label": "#1f2d3a",
+      "label-muted": "#5b5347",
+      "label-halo": "#fbf6ec",
+      "label-water": "#ffffff",
+      "label-water-halo": "#1f6fa8",
+      "shade": "#22344f",
+      "light": "#ffffff",
+      "space": "#eef3f2",
+      "atmosphere": "#bfe3ee"
+    },
+    "data": {
+      "reef": "#d4326a",
+      "point": "#5a2a9c",
+      "beach": "#855000",
+      "rivermouth": "#14213d",
+      "casing": "#ffffff",
+      "rim": "#14213d",
+      "selection": "#101820",
+      "swell": "#ffffff",
+      "swell-line": "#14213d",
+      "dim": "#8a94a0"
+    }
+  },
+  "dark": {
+    "$description": "Night swell: ink land, luminous shelf, near-black abyss.",
+    "depth": ["#63dccd", "#48c9c2", "#2fb0b8", "#1f9db5", "#166f98", "#124f7a", "#0f3a61", "#0c2a4a", "#081a33"],
+    "map": {
+      "land": "#1d232b",
+      "lake": "#1c5a70",
+      "ice": "#2a323c",
+      "greenspace": "#182420",
+      "sand": "#3a3324",
+      "built": "#1e252d",
+      "road": "#2f3841",
+      "road-casing": "#0f1419",
+      "boundary": "#5e6873",
+      "coast": "#9ff5e4",
+      "label": "#eef3f6",
+      "label-muted": "#a9b3bd",
+      "label-halo": "#12161c",
+      "label-water": "#e2f4fa",
+      "label-water-halo": "#0c2a4a",
+      "shade": "#02060c",
+      "light": "#b9fff2",
+      "space": "#070b11",
+      "atmosphere": "#1f9db5"
+    },
+    "data": {
+      "reef": "#ff8266",
+      "point": "#c58bff",
+      "beach": "#ffd166",
+      "rivermouth": "#f4f7fa",
+      "casing": "#0b1118",
+      "rim": "#d9fff8",
+      "selection": "#ffffff",
+      "swell": "#b9fff2",
+      "swell-line": "#f4f7fa",
+      "dim": "#5e6873"
+    }
+  }
+}

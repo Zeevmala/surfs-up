@@ -1,0 +1,526 @@
+{
+ "pipeline": {
+  "windowDeg": 315,
+  "seaShare": 0.47
+ },
+ "sunset-beach": {
+  "windowDeg": 315,
+  "seaShare": 0.53
+ },
+ "waimea-bay": {
+  "windowDeg": 315,
+  "seaShare": 0.36
+ },
+ "haleiwa": {
+  "windowDeg": 315,
+  "seaShare": 0.36
+ },
+ "waikiki": {
+  "windowDeg": 180,
+  "seaShare": 0.33
+ },
+ "peahi": {
+  "windowDeg": 337.5,
+  "seaShare": 0.28
+ },
+ "honolua-bay": {
+  "windowDeg": 0,
+  "seaShare": 0.22
+ },
+ "hanalei": {
+  "windowDeg": 315,
+  "seaShare": 0.36
+ },
+ "teahupoo": {
+  "windowDeg": 225,
+  "seaShare": 0.67
+ },
+ "cloudbreak": {
+  "windowDeg": 225,
+  "seaShare": 1
+ },
+ "restaurants": {
+  "windowDeg": 225,
+  "seaShare": 1
+ },
+ "mavericks": {
+  "windowDeg": 292.5,
+  "seaShare": 0.75
+ },
+ "steamer-lane": {
+  "windowDeg": 262.5,
+  "seaShare": 0.61
+ },
+ "rincon": {
+  "windowDeg": 270,
+  "seaShare": 0.53
+ },
+ "malibu": {
+  "windowDeg": 180,
+  "seaShare": 0.5
+ },
+ "trestles": {
+  "windowDeg": 202.5,
+  "seaShare": 0.58
+ },
+ "huntington": {
+  "windowDeg": 225,
+  "seaShare": 0.58
+ },
+ "blacks": {
+  "windowDeg": 292.5,
+  "seaShare": 0.44
+ },
+ "ocean-beach-sf": {
+  "windowDeg": 292.5,
+  "seaShare": 0.5
+ },
+ "tofino": {
+  "windowDeg": 270,
+  "seaShare": 0.44
+ },
+ "cape-hatteras": {
+  "windowDeg": 67.5,
+  "seaShare": 0.42
+ },
+ "sebastian-inlet": {
+  "windowDeg": 45,
+  "seaShare": 0.61
+ },
+ "ditch-plains": {
+  "windowDeg": 135,
+  "seaShare": 0.44
+ },
+ "lawrencetown": {
+  "windowDeg": 180,
+  "seaShare": 0.75
+ },
+ "todos-santos": {
+  "windowDeg": 315,
+  "seaShare": 0.92
+ },
+ "scorpion-bay": {
+  "windowDeg": 180,
+  "seaShare": 0.44
+ },
+ "puerto-escondido": {
+  "windowDeg": 202.5,
+  "seaShare": 0.06
+ },
+ "barra-de-la-cruz": {
+  "windowDeg": 180,
+  "seaShare": 0.08
+ },
+ "pascuales": {
+  "windowDeg": 225,
+  "seaShare": 0.28
+ },
+ "punta-roca": {
+  "windowDeg": 202.5,
+  "seaShare": 0.33
+ },
+ "el-sunzal": {
+  "windowDeg": 202.5,
+  "seaShare": 0.28
+ },
+ "popoyo": {
+  "windowDeg": 225,
+  "seaShare": 0.56
+ },
+ "witchs-rock": {
+  "windowDeg": 225,
+  "seaShare": 0.31
+ },
+ "pavones": {
+  "windowDeg": 225,
+  "seaShare": 0.25
+ },
+ "playa-hermosa-cr": {
+  "windowDeg": 225,
+  "seaShare": 0.44
+ },
+ "salsa-brava": {
+  "windowDeg": 45,
+  "seaShare": 0.25
+ },
+ "santa-catalina": {
+  "windowDeg": 225,
+  "seaShare": 0.19
+ },
+ "tres-palmas": {
+  "windowDeg": 327.5,
+  "seaShare": 0.44
+ },
+ "soup-bowl": {
+  "windowDeg": 22.5,
+  "seaShare": 0.33
+ },
+ "chicama": {
+  "windowDeg": 225,
+  "seaShare": 0.28
+ },
+ "pacasmayo": {
+  "windowDeg": 225,
+  "seaShare": 0.5
+ },
+ "cabo-blanco": {
+  "windowDeg": 315,
+  "seaShare": 0.31
+ },
+ "pico-alto": {
+  "windowDeg": 225,
+  "seaShare": 0.44
+ },
+ "montanita": {
+  "windowDeg": 315,
+  "seaShare": 0.44
+ },
+ "punta-de-lobos": {
+  "windowDeg": 225,
+  "seaShare": 0.5
+ },
+ "el-gringo": {
+  "windowDeg": 225,
+  "seaShare": 0.5
+ },
+ "joaquina": {
+  "windowDeg": 157.5,
+  "seaShare": 0.33
+ },
+ "itauna": {
+  "windowDeg": 180,
+  "seaShare": 0.42
+ },
+ "cacimba-do-padre": {
+  "windowDeg": 0,
+  "seaShare": 0.39
+ },
+ "nazare": {
+  "windowDeg": 292.5,
+  "seaShare": 0.56
+ },
+ "supertubos": {
+  "windowDeg": 270,
+  "seaShare": 0.39
+ },
+ "ribeira-dilhas": {
+  "windowDeg": 315,
+  "seaShare": 0.19
+ },
+ "coxos": {
+  "windowDeg": 315,
+  "seaShare": 0.42
+ },
+ "carcavelos": {
+  "windowDeg": 270,
+  "seaShare": 0.25
+ },
+ "jardim-do-mar": {
+  "windowDeg": 300,
+  "seaShare": 0.39
+ },
+ "mundaka": {
+  "windowDeg": 355,
+  "seaShare": 0.22
+ },
+ "rodiles": {
+  "windowDeg": 345,
+  "seaShare": 0.19
+ },
+ "el-quemao": {
+  "windowDeg": 315,
+  "seaShare": 0.22
+ },
+ "el-confital": {
+  "windowDeg": 337.5,
+  "seaShare": 0.39
+ },
+ "la-graviere": {
+  "windowDeg": 292.5,
+  "seaShare": 0.5
+ },
+ "cote-des-basques": {
+  "windowDeg": 315,
+  "seaShare": 0.39
+ },
+ "la-torche": {
+  "windowDeg": 270,
+  "seaShare": 0.39
+ },
+ "fistral": {
+  "windowDeg": 270,
+  "seaShare": 0.25
+ },
+ "thurso-east": {
+  "windowDeg": 330,
+  "seaShare": 0.17
+ },
+ "bundoran": {
+  "windowDeg": 315,
+  "seaShare": 0.17
+ },
+ "mullaghmore": {
+  "windowDeg": 292.5,
+  "seaShare": 0.56
+ },
+ "unstad": {
+  "windowDeg": 315,
+  "seaShare": 0.11
+ },
+ "klitmoller": {
+  "windowDeg": 270,
+  "seaShare": 0.17
+ },
+ "thorli": {
+  "windowDeg": 202.5,
+  "seaShare": 0.72
+ },
+ "capo-mannu": {
+  "windowDeg": 315,
+  "seaShare": 0.67
+ },
+ "hilton-beach": {
+  "windowDeg": 270,
+  "seaShare": 0.47
+ },
+ "bat-galim": {
+  "windowDeg": 315,
+  "seaShare": 0.53
+ },
+ "anchor-point": {
+  "windowDeg": 300,
+  "seaShare": 0.47
+ },
+ "killer-point": {
+  "windowDeg": 315,
+  "seaShare": 0.61
+ },
+ "safi": {
+  "windowDeg": 290,
+  "seaShare": 0.25
+ },
+ "ngor-right": {
+  "windowDeg": 315,
+  "seaShare": 0.72
+ },
+ "ouakam": {
+  "windowDeg": 285,
+  "seaShare": 0.11
+ },
+ "ponta-preta": {
+  "windowDeg": 315,
+  "seaShare": 0.56
+ },
+ "robertsport": {
+  "windowDeg": 225,
+  "seaShare": 0.33
+ },
+ "skeleton-bay": {
+  "windowDeg": 225,
+  "seaShare": 0.64
+ },
+ "dungeons": {
+  "windowDeg": 225,
+  "seaShare": 0.69
+ },
+ "muizenberg": {
+  "windowDeg": 157.5,
+  "seaShare": 0.33
+ },
+ "j-bay": {
+  "windowDeg": 185,
+  "seaShare": 0.31
+ },
+ "new-pier": {
+  "windowDeg": 147.5,
+  "seaShare": 0.36
+ },
+ "ponta-do-ouro": {
+  "windowDeg": 157.5,
+  "seaShare": 0.53
+ },
+ "tofinho": {
+  "windowDeg": 157.5,
+  "seaShare": 0.5
+ },
+ "pasta-point": {
+  "windowDeg": 157.5,
+  "seaShare": 0.92
+ },
+ "cokes": {
+  "windowDeg": 135,
+  "seaShare": 0.5
+ },
+ "arugam-bay": {
+  "windowDeg": 157.5,
+  "seaShare": 0.56
+ },
+ "hikkaduwa": {
+  "windowDeg": 225,
+  "seaShare": 0.19
+ },
+ "covelong": {
+  "windowDeg": 135,
+  "seaShare": 0.58
+ },
+ "st-leu": {
+  "windowDeg": 225,
+  "seaShare": 0.33
+ },
+ "tamarin-bay": {
+  "windowDeg": 230,
+  "seaShare": 0.06
+ },
+ "uluwatu": {
+  "windowDeg": 225,
+  "seaShare": 0.44
+ },
+ "padang-padang": {
+  "windowDeg": 265,
+  "seaShare": 0.22
+ },
+ "bingin": {
+  "windowDeg": 255,
+  "seaShare": 0.22
+ },
+ "kuta-beach": {
+  "windowDeg": 225,
+  "seaShare": 0.11
+ },
+ "canggu": {
+  "windowDeg": 225,
+  "seaShare": 0.31
+ },
+ "keramas": {
+  "windowDeg": 202.5,
+  "seaShare": 0.39
+ },
+ "g-land": {
+  "windowDeg": 265,
+  "seaShare": 0.17
+ },
+ "desert-point": {
+  "windowDeg": 225,
+  "seaShare": 0.5
+ },
+ "lakey-peak": {
+  "windowDeg": 225,
+  "seaShare": 0.58
+ },
+ "occys-left": {
+  "windowDeg": 225,
+  "seaShare": 0.22
+ },
+ "t-land": {
+  "windowDeg": 225,
+  "seaShare": 0.25
+ },
+ "lagundri": {
+  "windowDeg": 225,
+  "seaShare": 0.06
+ },
+ "lances-right": {
+  "windowDeg": 240,
+  "seaShare": 0.36
+ },
+ "macaronis": {
+  "windowDeg": 225,
+  "seaShare": 0.14
+ },
+ "cloud-9": {
+  "windowDeg": 67.5,
+  "seaShare": 0.64
+ },
+ "tsurigasaki": {
+  "windowDeg": 112.5,
+  "seaShare": 0.44
+ },
+ "kaifu": {
+  "windowDeg": 157.5,
+  "seaShare": 0.22
+ },
+ "jinzun": {
+  "windowDeg": 45,
+  "seaShare": 0.5
+ },
+ "riyue-bay": {
+  "windowDeg": 77.5,
+  "seaShare": 0.25
+ },
+ "snapper-rocks": {
+  "windowDeg": 112.5,
+  "seaShare": 0.64
+ },
+ "kirra": {
+  "windowDeg": 75,
+  "seaShare": 0.22
+ },
+ "burleigh-heads": {
+  "windowDeg": 112.5,
+  "seaShare": 0.36
+ },
+ "noosa": {
+  "windowDeg": 42.5,
+  "seaShare": 0.19
+ },
+ "the-pass": {
+  "windowDeg": 90,
+  "seaShare": 0.25
+ },
+ "lennox-head": {
+  "windowDeg": 147.5,
+  "seaShare": 0.28
+ },
+ "angourie": {
+  "windowDeg": 135,
+  "seaShare": 0.5
+ },
+ "crescent-head": {
+  "windowDeg": 67.5,
+  "seaShare": 0.47
+ },
+ "north-narrabeen": {
+  "windowDeg": 90,
+  "seaShare": 0.19
+ },
+ "bondi": {
+  "windowDeg": 180,
+  "seaShare": 0.25
+ },
+ "bells-beach": {
+  "windowDeg": 195,
+  "seaShare": 0.22
+ },
+ "shipstern-bluff": {
+  "windowDeg": 225,
+  "seaShare": 0.53
+ },
+ "margaret-river": {
+  "windowDeg": 225,
+  "seaShare": 0.42
+ },
+ "gnaraloo": {
+  "windowDeg": 250,
+  "seaShare": 0.17
+ },
+ "cactus": {
+  "windowDeg": 225,
+  "seaShare": 0.11
+ },
+ "raglan": {
+  "windowDeg": 280,
+  "seaShare": 0.31
+ },
+ "piha": {
+  "windowDeg": 225,
+  "seaShare": 0.31
+ },
+ "shipwreck-bay": {
+  "windowDeg": 310,
+  "seaShare": 0.11
+ },
+ "wainui": {
+  "windowDeg": 90,
+  "seaShare": 0.22
+ }
+}

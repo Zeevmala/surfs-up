@@ -1,0 +1,39 @@
+{
+  "name": "surfs-up",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Surf's Up: a bathymetric web map of the world's surf breaks",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:design && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "node design/check-colors.mjs src index.html",
+    "test": "node --test design/test/*.test.mjs && vitest run",
+    "build:design": "node design/scripts/build-surf.mjs",
+    "build:spots": "node scripts/build-spots.mjs",
+    "build:windows": "node scripts/build-windows.mjs && node scripts/build-spots.mjs",
+    "build:land": "node scripts/build-land.mjs",
+    "verify:spots": "NODE_USE_ENV_PROXY=1 node scripts/verify-spots.mjs",
+    "qa:render": "node scripts/qa-render.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "^6.20.0"
+  },
+  "devDependencies": {
+    "@mapbox/vector-tile": "^3.0.0",
+    "@maplibre/maplibre-gl-style-spec": "^27.0.0",
+    "@types/geojson": "^7946.0.16",
+    "mapshaper": "^0.8.17",
+    "pbf": "^5.2.1",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

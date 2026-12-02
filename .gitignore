@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.cache/
+qa-shots/
+.factory-run/
+*.log
+.env*
