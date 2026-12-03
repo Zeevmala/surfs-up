@@ -83,7 +83,8 @@ export function addSpotLayers(map: MapLibreMap, theme: ThemeId, spots: SpotColle
         "icon-image": ["concat", "spot-", ["get", "type"]],
         "icon-size": ["interpolate", ["linear"], ["zoom"], 1, byTier(0.42, 0.32, 0.26), 6, byTier(0.62, 0.52, 0.46), 11, byTier(0.82, 0.74, 0.68)],
         "icon-allow-overlap": true,
-        "icon-ignore-placement": true,
+        // Markers always draw, and basemap labels give way to them.
+        "icon-ignore-placement": false,
         "symbol-sort-key": ["-", 4, ["get", "tier"]],
       },
     },
@@ -109,7 +110,7 @@ export function addSpotLayers(map: MapLibreMap, theme: ThemeId, spots: SpotColle
         "icon-image": ["concat", "spot-", ["get", "type"]],
         "icon-size": ["interpolate", ["linear"], ["zoom"], 1, 0.6, 11, 0.9],
         "icon-allow-overlap": true,
-        "icon-ignore-placement": true,
+        "icon-ignore-placement": false,
       },
     },
     {

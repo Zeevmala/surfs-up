@@ -18,7 +18,7 @@ import { REGION_LABEL } from "./ui/labels";
 import { inSeason, renderPanel, visibleSpots, type PanelState } from "./ui/panel";
 
 const SPOT_ZOOM = 11.2;
-const PHONE = window.matchMedia("(max-width: 760px)");
+const PHONE = window.matchMedia("(max-width: 960px)");
 const REDUCED_MOTION = window.matchMedia("(prefers-reduced-motion: reduce)");
 /** Degrees of longitude per second the globe drifts before the first interaction. */
 const IDLE_SPIN_DEG_PER_S = 2.2;

@@ -63,6 +63,14 @@ export function buildStyle(theme: ThemeId): StyleSpecification {
     "text-halo-width": 1.2,
     "text-halo-blur": 0.6,
   };
+  // Above zoom 8 a sea name sits on pale coastal water, where light text on a blue halo smears.
+  const SHALLOW_LABEL_ZOOM = 8;
+  const coastalWaterLabel = {
+    "text-color": ["step", ["zoom"], m["label-water"], SHALLOW_LABEL_ZOOM, m["label-shallow"]],
+    "text-halo-color": ["step", ["zoom"], withAlpha(m["label-water-halo"], 0.85), SHALLOW_LABEL_ZOOM, withAlpha(m["label-shallow-halo"], 0.85)],
+    "text-halo-width": 1.2,
+    "text-halo-blur": 0.6,
+  } satisfies NonNullable<Extract<LayerSpecification, { type: "symbol" }>["paint"]>;
   const landLabel = (color: string) => ({ "text-color": color, "text-halo-color": m["label-halo"], "text-halo-width": 1.5 });
 
   const layers: LayerSpecification[] = [
@@ -164,7 +172,7 @@ export function buildStyle(theme: ThemeId): StyleSpecification {
       source: SOURCES.ofm,
       "source-layer": "transportation",
       minzoom: 11,
-      filter: ["in", ["get", "class"], ["literal", ["motorway", "trunk", "primary", "secondary", "tertiary", "minor", "pier"]]],
+      filter: ["in", ["get", "class"], ["literal", ["motorway", "trunk", "primary", "secondary"]]],
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": m["road-casing"], "line-width": ["interpolate", ["exponential", 1.5], ["zoom"], 11, 1.6, 15, 9] },
     },
@@ -182,8 +190,19 @@ export function buildStyle(theme: ThemeId): StyleSpecification {
       layout: { "line-cap": "round", "line-join": "round" },
       paint: {
         "line-color": m.road,
-        "line-opacity": ["interpolate", ["linear"], ["zoom"], 8, 0.5, 11, 1],
-        "line-width": ["interpolate", ["exponential", 1.5], ["zoom"], 8, 0.5, 11, 1, 15, 6],
+        // Streets are context, not content: they stay thin and partly transparent so the land recedes.
+        "line-opacity": ["interpolate", ["linear"], ["zoom"], 8, 0.5, 11, ["match", ["get", "class"], ["motorway", "trunk", "primary", "secondary"], 1, 0.6]],
+        "line-width": [
+          "interpolate",
+          ["exponential", 1.5],
+          ["zoom"],
+          8,
+          0.5,
+          11,
+          ["match", ["get", "class"], ["motorway", "trunk", "primary", "secondary"], 1, 0.4],
+          15,
+          ["match", ["get", "class"], ["motorway", "trunk", "primary", "secondary"], 6, 2.5],
+        ],
       },
     },
     {
@@ -269,7 +288,7 @@ export function buildStyle(theme: ThemeId): StyleSpecification {
         "text-letter-spacing": 0.12,
         "text-max-width": 7,
       },
-      paint: waterLabel,
+      paint: coastalWaterLabel,
     },
     {
       id: "place-country",
