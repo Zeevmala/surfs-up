@@ -93,6 +93,9 @@ for (const theme of THEMES) {
     assert.ok(contrast(t.map.label, t.map["label-halo"]) >= TEXT);
     assert.ok(contrast(t.map["label-muted"], t.map["label-halo"]) >= TEXT);
     assert.ok(contrast(t.map["label-water"], t.map["label-water-halo"]) >= TEXT);
+    // Near a coast the sea is pale, so sea names switch to a dark text on a pale halo above zoom 8.
+    assert.ok(contrast(t.map["label-shallow"], t.map["label-shallow-halo"]) >= TEXT);
+    for (const shallow of t.depth.slice(0, 3)) assert.ok(contrast(t.map["label-shallow"], shallow) >= TEXT, `sea name on ${shallow}`);
   });
 
   test(`${theme}: the coast is drawn, because pale land and pale shallows are too close on their own`, () => {

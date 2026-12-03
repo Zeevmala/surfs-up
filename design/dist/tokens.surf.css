@@ -26,6 +26,8 @@
   --surf-map-label-halo: #fbf6ec;
   --surf-map-label-water: #ffffff;
   --surf-map-label-water-halo: #1f6fa8;
+  --surf-map-label-shallow: #174584;
+  --surf-map-label-shallow-halo: #d4f5ec;
   --surf-map-shade: #22344f;
   --surf-map-light: #ffffff;
   --surf-map-space: #eef3f2;
@@ -46,8 +48,8 @@
   :root:not([data-theme="light"]) {
     --surf-depth-1: #63dccd;
     --surf-depth-2: #48c9c2;
-    --surf-depth-3: #2fb0b8;
-    --surf-depth-4: #1f9db5;
+    --surf-depth-3: #29a4b1;
+    --surf-depth-4: #1a88a6;
     --surf-depth-5: #166f98;
     --surf-depth-6: #124f7a;
     --surf-depth-7: #0f3a61;
@@ -68,6 +70,8 @@
     --surf-map-label-halo: #12161c;
     --surf-map-label-water: #e2f4fa;
     --surf-map-label-water-halo: #0c2a4a;
+    --surf-map-label-shallow: #081a33;
+    --surf-map-label-shallow-halo: #63dccd;
     --surf-map-shade: #02060c;
     --surf-map-light: #b9fff2;
     --surf-map-space: #070b11;
@@ -88,8 +92,8 @@
 [data-theme="dark"] {
   --surf-depth-1: #63dccd;
   --surf-depth-2: #48c9c2;
-  --surf-depth-3: #2fb0b8;
-  --surf-depth-4: #1f9db5;
+  --surf-depth-3: #29a4b1;
+  --surf-depth-4: #1a88a6;
   --surf-depth-5: #166f98;
   --surf-depth-6: #124f7a;
   --surf-depth-7: #0f3a61;
@@ -110,6 +114,8 @@
   --surf-map-label-halo: #12161c;
   --surf-map-label-water: #e2f4fa;
   --surf-map-label-water-halo: #0c2a4a;
+  --surf-map-label-shallow: #081a33;
+  --surf-map-label-shallow-halo: #63dccd;
   --surf-map-shade: #02060c;
   --surf-map-light: #b9fff2;
   --surf-map-space: #070b11;

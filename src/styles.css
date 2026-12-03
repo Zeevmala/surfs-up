@@ -2,6 +2,7 @@
 
 :root {
   --su-panel-w: 348px;
+  --su-legend-w: 196px;
   --su-gap: var(--cw-space-4);
   --su-sheet-h: 0px;
 }
@@ -351,12 +352,13 @@ ul {
 .su-season {
   position: fixed;
   inset-block-end: calc(var(--su-gap) + 28px);
-  inset-inline: calc(var(--su-panel-w) + 2 * var(--su-gap)) var(--su-gap);
+  /* Centred in the space between the panel and the legend, so the two never overlap. */
+  inset-inline: calc(var(--su-panel-w) + 2 * var(--su-gap)) calc(var(--su-legend-w) + 2 * var(--su-gap));
   z-index: var(--cw-z-overlay);
   display: grid;
   gap: var(--cw-space-2);
   inline-size: fit-content;
-  max-inline-size: calc(100vw - var(--su-panel-w) - 3 * var(--su-gap));
+  max-inline-size: calc(100vw - var(--su-panel-w) - var(--su-legend-w) - 4 * var(--su-gap));
   margin-inline: auto;
   padding: var(--cw-space-2) var(--cw-space-3) var(--cw-space-3);
   border: var(--cw-stroke-hairline) solid var(--cw-border);
@@ -408,7 +410,7 @@ ul {
   position: fixed;
   inset-block-end: calc(var(--su-gap) + 28px);
   inset-inline-end: var(--su-gap);
-  inline-size: 196px;
+  inline-size: var(--su-legend-w);
 }
 
 .su-legend[hidden] {
@@ -507,7 +509,19 @@ ul {
 
 /* ---------- Phone: the panel becomes the sheet ---------- */
 
-@media (max-width: 760px) {
+/* Narrow desktop: the season bar has about 400px between panel and legend. */
+@media (min-width: 961px) and (max-width: 1120px) {
+  .su-season__months {
+    gap: 0;
+  }
+
+  .su-season__month {
+    min-inline-size: 28px;
+    padding-inline: var(--cw-space-1);
+  }
+}
+
+@media (max-width: 960px) {
   .su-panel {
     inset-block: auto 0;
     inset-inline: 0;

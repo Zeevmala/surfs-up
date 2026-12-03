@@ -32,7 +32,7 @@ for (const view of views) {
   const [name, hash = "", theme = "light", size = "1280x800"] = view.split("::");
   const [width, height] = size.split("x").map(Number);
   // Reduced motion stops the swell animation, so the map can report that it has finished loading.
-  const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: scale, colorScheme: theme, reducedMotion: "reduce", hasTouch: width < 760 });
+  const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: scale, colorScheme: theme, reducedMotion: "reduce", hasTouch: width <= 960 });
   const page = await context.newPage();
   page.on("console", (message) => {
     if (message.type() !== "error" || message.text().includes("GPU stall")) return;
