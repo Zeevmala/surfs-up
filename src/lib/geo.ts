@@ -13,9 +13,14 @@ export function destination(origin: LonLat, bearingDeg: number, distanceM: numbe
   const lat1 = origin[1] * RAD;
   const bearing = bearingDeg * RAD;
   const angular = distanceM / EARTH_RADIUS_M;
-  const sinLat2 = Math.sin(lat1) * Math.cos(angular) + Math.cos(lat1) * Math.sin(angular) * Math.cos(bearing);
-  const lat2 = Math.asin(Math.min(1, Math.max(-1, sinLat2)));
-  const dLon = Math.atan2(Math.sin(bearing) * Math.sin(angular) * Math.cos(lat1), Math.cos(angular) - Math.sin(lat1) * sinLat2);
+  // The destination as a vector in the origin's own frame: toward the pole in the meridian plane,
+  // east, and along the axis. atan2 on the components keeps full precision at the poles, where
+  // asin of a value next to 1 loses the last metres and the longitude with them.
+  const meridian = Math.cos(angular) * Math.cos(lat1) - Math.sin(angular) * Math.sin(lat1) * Math.cos(bearing);
+  const east = Math.sin(angular) * Math.sin(bearing);
+  const axis = Math.cos(angular) * Math.sin(lat1) + Math.sin(angular) * Math.cos(lat1) * Math.cos(bearing);
+  const lat2 = Math.atan2(axis, Math.hypot(meridian, east));
+  const dLon = Math.atan2(east, meridian);
   return [origin[0] + dLon / RAD, lat2 / RAD];
 }
 

@@ -22,4 +22,4 @@ tags: [gate, crs]
 **Rule:** what to do next time, specific enough to act on.
 ```
 
-The frontmatter is plain YAML between two `---` lines, with exactly these three keys: `date` (ISO date), `ticket` (issue number, no `#`), `tags` (one to four lowercase words naming the area, such as `gate`, `crs`, `tests`, `deps`, `i18n`). It makes lessons searchable by tag here and in Obsidian, and lets the curate run group them.
+The frontmatter is plain YAML between two `---` lines, with exactly these three keys: `date` (ISO date), `ticket` (issue number, no `#`), `tags` (one to four lowercase words naming the area, such as `gate`, `crs`, `tests`, `deps`, `i18n`). It makes lessons searchable by tag here and in Obsidian, and lets the curate run group them. Write the first `#` heading as the rule itself, not as a label like "Lesson from issue 12": it is the line a lessons index shows. `test/docs.test.ts` fails the gate on a lesson with another name or frontmatter.

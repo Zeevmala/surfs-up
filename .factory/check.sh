@@ -12,5 +12,5 @@ cd "$APP_DIR"
 node design/scripts/build-surf.mjs --check   # generated theme tokens match their source
 npm run lint                                 # no hand-written colours outside the tokens
 npm run typecheck
-npm run test                                 # design contrast and CVD rules, then unit and data tests
+npm run test                                 # design contrast and CVD rules, then unit, property, data and document tests
 npm run build
