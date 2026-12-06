@@ -62,3 +62,14 @@ describe("formatCoordinates", () => {
     expect(formatCoordinates([115.088, -8.815])).toBe("8.8150° S 115.0880° E");
   });
 });
+
+describe("the build scripts", () => {
+  it("take their spherical geometry from src/lib/geo.ts and keep no copy of it", async () => {
+    const fs = await import("node:fs");
+    for (const name of ["build-windows.mjs", "verify-spots.mjs"]) {
+      const source = fs.readFileSync(new URL(`../scripts/${name}`, import.meta.url), "utf8");
+      expect(source, name).toContain('from "../src/lib/geo.ts"');
+      expect(source, name).not.toMatch(/Math\.(asin|atan2)\b/);
+    }
+  });
+});

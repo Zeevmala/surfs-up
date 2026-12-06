@@ -7,7 +7,7 @@
   "homepage": "https://zeevmala.github.io/surfs-up/",
   "license": "MIT",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.18"
   },
   "scripts": {
     "dev": "vite",

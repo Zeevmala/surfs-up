@@ -16,14 +16,14 @@ npm run dev                # http://localhost:5173
 bash .factory/check.sh     # the gate: token check, lint, typecheck, tests, build
 ```
 
-Node 22. The gate needs no network. The map itself loads tiles from OpenFreeMap and Terrain Tiles on AWS.
+Node 22.18 or later. The gate needs no network. The map itself loads tiles from OpenFreeMap and Terrain Tiles on AWS.
 
 ## What is measured
 
 - 131 breaks: 51 reef, 45 point, 31 beach, 4 river mouth, in nine regions.
-- 16 design tests on the two colour themes (contrast, colour-vision simulation, ramp order) and 63 unit, property, data and document tests. The property tests draw 500 generated cases each, with a fixed seed.
+- 16 design tests on the two colour themes (contrast, colour-vision simulation, ramp order) and 64 unit, property, data and document tests. The property tests draw 500 generated cases each, with a fixed seed.
 - Every break has sea and land within 2.5 km and an open-water ray to 8.5 km within 120° of its swell direction, checked against the elevation model. At 14 breaks the swell wraps in from more than 20° off its direction.
-- Build output 6.4 MB, of which 2.8 MB is land and reef geometry and 1.7 MB is label glyphs. The script is 305 kB gzipped.
+- Build output 7.0 MB (bytes of every file in `dist/`), of which 2.8 MB is land and reef geometry, 1.7 MB is label glyphs, 2.0 MB is script, styles and interface fonts, and 0.4 MB is the preview image. The script is 305 kB gzipped.
 
 ## What it is not
 
@@ -41,4 +41,6 @@ Known limits and the reasoning behind the basemap are in [the design](docs/desig
 
 Map data © OpenStreetMap contributors, © OpenMapTiles, served by OpenFreeMap. Elevation from Terrain Tiles (ETOPO1, NOAA; SRTM, USGS). Land and reefs from Natural Earth. Fonts: IBM Plex and Noto Sans. Full list in [NOTICE.md](NOTICE.md).
 
-No licence file is included yet; that choice is the owner's.
+## Licence
+
+The code and the gazetteer are under the [MIT licence](LICENSE). Map data, elevation, Natural Earth geometry and the fonts keep their own terms, listed in [NOTICE.md](NOTICE.md).
