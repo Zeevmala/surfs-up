@@ -12,6 +12,7 @@ import fs from "node:fs";
 import { VectorTile } from "@mapbox/vector-tile";
 import * as pbfModule from "pbf";
 const Pbf = pbfModule.PbfReader ?? pbfModule.default ?? pbfModule.Pbf;
+import { distance } from "../src/lib/geo.ts";
 import { parseSpots } from "./lib/spots.mjs";
 
 const Z = 14;
@@ -21,15 +22,9 @@ const GENERIC = new Set([
   "north", "south", "east", "west", "head", "heads", "island", "isla", "ilha", "cape", "cabo", "capo", "port", "puerto", "porto", "saint", "san", "santa",
   "pier", "harbour", "rock", "rocks", "reef", "right", "left", "main", "break", "surf", "surfers", "peak", "shore", "coast", "new", "lighthouse",
 ]);
-const R = 6_371_008.8;
 
 const normalise = (text) => text.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[ʻ'’`]/g, "").toLowerCase();
 const words = (text) => normalise(text).split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !GENERIC.has(w));
-function haversine(a, b) {
-  const rad = Math.PI / 180;
-  const h = Math.sin(((b[1] - a[1]) * rad) / 2) ** 2 + Math.cos(a[1] * rad) * Math.cos(b[1] * rad) * Math.sin(((b[0] - a[0]) * rad) / 2) ** 2;
-  return 2 * R * Math.asin(Math.sqrt(h));
-}
 function tileOf(lon, lat) {
   const n = 2 ** Z;
   const rad = (lat * Math.PI) / 180;
@@ -68,7 +63,7 @@ for (const spot of spots) {
           const geometry = feature.toGeoJSON((((tx + dx) % n) + n) % n, ty + dy, Z).geometry;
           let coords = geometry.coordinates;
           while (Array.isArray(coords[0])) coords = coords[Math.floor(coords.length / 2)];
-          named.push({ name, layer: layerName, metres: haversine([spot.lon, spot.lat], coords), at: coords });
+          named.push({ name, layer: layerName, metres: distance([spot.lon, spot.lat], coords), at: coords });
         }
       }
     }

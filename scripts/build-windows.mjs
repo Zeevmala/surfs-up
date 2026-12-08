@@ -10,11 +10,11 @@
  * ocean values are ETOPO1 at 1 arc-minute, so "water" here is coarse). Ray points are great-circle destinations.
  */
 import fs from "node:fs";
+// Node 22.18 or later reads the TypeScript module directly; the map and this script share one geometry.
+import { destination } from "../src/lib/geo.ts";
 import { elevation } from "./lib/dem.mjs";
 import { parseSpots } from "./lib/spots.mjs";
 
-const RAD = Math.PI / 180;
-const R = 6_371_008.8;
 const RAY_KM = [1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5, 8.5];
 const OPEN_FRACTION = 0.85;
 const NEAR_KM = 2.5;
@@ -23,16 +23,6 @@ const OFFSHORE = new Set(["cloudbreak", "restaurants"]);
 
 /** Vertical datum note: SRTM-derived tiles store sea as exactly 0 m, ETOPO1 cells as negative. Both are sea. */
 const isSea = (/** @type {number} */ metres) => metres <= 0;
-
-/** Great-circle destination; [lon, lat] degrees in and out. */
-function destination([lon, lat], bearing, metres) {
-  const d = metres / R;
-  const lat1 = lat * RAD;
-  const sinLat2 = Math.sin(lat1) * Math.cos(d) + Math.cos(lat1) * Math.sin(d) * Math.cos(bearing * RAD);
-  const lat2 = Math.asin(sinLat2);
-  const dLon = Math.atan2(Math.sin(bearing * RAD) * Math.sin(d) * Math.cos(lat1), Math.cos(d) - Math.sin(lat1) * sinLat2);
-  return [lon + dLon / RAD, lat2 / RAD];
-}
 
 async function waterFraction(origin, bearing) {
   let water = 0;

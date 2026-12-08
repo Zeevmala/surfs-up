@@ -4,9 +4,10 @@
   "private": true,
   "type": "module",
   "description": "Surf's Up: a bathymetric web map of the world's surf breaks",
+  "homepage": "https://zeevmala.github.io/surfs-up/",
   "license": "MIT",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.18"
   },
   "scripts": {
     "dev": "vite",
@@ -29,6 +30,7 @@
     "@mapbox/vector-tile": "^3.0.0",
     "@maplibre/maplibre-gl-style-spec": "^27.0.0",
     "@types/geojson": "^7946.0.16",
+    "fast-check": "^4.11.0",
     "mapshaper": "^0.8.17",
     "pbf": "^5.2.1",
     "pngjs": "^7.0.0",
