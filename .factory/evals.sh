@@ -92,4 +92,8 @@ node "$E/record.mjs" --id data.provenance --status "$status" --value "$gap_n" --
 # .maplibregl-canvas appears only once MapLibre has created its WebGL canvas inside #map.
 [ -d dist ] && node "$E/page-check.mjs" --dir dist --base / --prefix design.home --wait-for .maplibregl-canvas
 
+# The owner's scenarios: the app driven with a fixed seed, clock and position (factory evals/DRIVE.md).
+# Tiles and the DEM come from fixtures in .factory/scenarios, so this too stays off the network.
+[ -d dist ] && [ -d .factory/scenarios ] && node "$E/drive.mjs" --dir dist --base / --scenarios .factory/scenarios --repeat 2
+
 exit 0

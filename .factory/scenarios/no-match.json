@@ -1,0 +1,31 @@
+{
+  "schema": "factory-drive/1",
+  "name": "no-match",
+  "description": "A shared link for Europe in July opens filtered; a search with no match there shows the empty message, and clearing it brings the 23 breaks back.",
+  "kind": "regression",
+  "viewport": "desktop",
+  "path": "/#m=7&r=europe",
+  "seed": 3,
+  "clock": { "at": "2026-12-20T09:00:00Z", "mode": "fixed" },
+  "network": {
+    "fixtures": {
+      "https://tiles.openfreemap.org/planet": "openfreemap-planet.tilejson",
+      "https://tiles.openfreemap.org/planet/**": "openfreemap-empty.pbf",
+      "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/**": "dem-terrarium-4000m.png"
+    }
+  },
+  "steps": [
+    { "wait": ".maplibregl-canvas", "timeout": 30000 },
+    { "until": { "loaded": true, "month": 7, "region": "europe", "visible": 23 }, "timeout": 30000, "note": "the hash wins over the clock's month" },
+    { "expect": { "selector": ".su-season__summary", "text": "65 of 131 breaks in season in July" } },
+    { "expect": { "selector": ".su-list__count", "text": "^23 breaks$" } },
+    { "fill": ["#spot-search", "pipeline"] },
+    { "expect": { "selector": ".su-list__empty", "text": "^No break matches" } },
+    { "expect": { "selector": ".su-list__count", "text": "^0 breaks$" } },
+    { "state": { "visible": 0, "selected": null } },
+    { "screenshot": "empty-list" },
+    { "fill": ["#spot-search", ""] },
+    { "expect": { "selector": ".su-list__count", "text": "^23 breaks$" } },
+    { "expect": { "selector": ".su-list__empty", "count": 0 } }
+  ]
+}

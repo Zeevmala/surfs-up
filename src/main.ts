@@ -98,6 +98,26 @@ async function start(): Promise<void> {
     });
   }
   (window as unknown as { __map: maplibregl.Map }).__map = map;
+  // Test hook for the factory's scenario driver (evals/DRIVE.md); present only when the driver sets __FACTORY__.
+  if ((window as unknown as { __FACTORY__?: unknown }).__FACTORY__) {
+    (window as unknown as { __factory: { state: () => unknown } }).__factory = {
+      state: () => {
+        const center = map.getCenter();
+        return {
+          loaded: map.loaded(),
+          month: state.month,
+          region: state.region,
+          query: state.query,
+          selected: state.selected?.properties.id ?? null,
+          visible: visibleSpots(state).length,
+          theme: currentTheme(),
+          legendOpen: state.legendOpen,
+          center: [Number(center.lng.toFixed(4)), Number(center.lat.toFixed(4))],
+          zoom: Number(map.getZoom().toFixed(2)),
+        };
+      },
+    };
+  }
 
   // ----- camera -----
   let interacted = state.selected !== null;
