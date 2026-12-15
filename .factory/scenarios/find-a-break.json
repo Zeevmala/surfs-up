@@ -1,0 +1,36 @@
+{
+  "schema": "factory-drive/1",
+  "name": "find-a-break",
+  "description": "Search for Pipeline on a phone, open its card, step to the next break, then go back to the list with the search kept.",
+  "kind": "regression",
+  "viewport": "phone",
+  "seed": 2,
+  "clock": { "at": "2026-12-20T09:00:00Z", "mode": "fixed" },
+  "network": {
+    "fixtures": {
+      "https://tiles.openfreemap.org/planet": "openfreemap-planet.tilejson",
+      "https://tiles.openfreemap.org/planet/**": "openfreemap-empty.pbf",
+      "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/**": "dem-terrarium-4000m.png"
+    }
+  },
+  "steps": [
+    { "wait": ".maplibregl-canvas", "timeout": 30000 },
+    { "until": { "loaded": true }, "timeout": 30000 },
+    { "fill": ["#spot-search", "pipeline"] },
+    { "expect": { "selector": ".su-list__count", "text": "^1 break$" } },
+    { "state": { "query": "pipeline", "visible": 1 } },
+    { "click": "[data-id=pipeline]" },
+    { "expect": { "selector": "#card-title", "text": "^Banzai Pipeline$" } },
+    { "until": { "selected": "pipeline", "center": { "near": [-158.053, 21.665], "within_m": 500 }, "zoom": { "gte": 11.2 } }, "note": "reduced motion jumps straight to the break" },
+    { "expect": { "selector": ".cw-badge--warning", "count": 0 }, "note": "Pipeline is in season in December" },
+    { "expect": { "selector": "title", "text": "^Banzai Pipeline · Surf's Up$", "visible": false } },
+    { "screenshot": "pipeline-card" },
+    { "click": "role=button[name='Next break']" },
+    { "expect": { "selector": "#card-title", "text": "^Sunset Beach$" } },
+    { "until": { "selected": "sunset-beach", "center": { "near": [-158.041, 21.679], "within_m": 500 } } },
+    { "press": "Escape" },
+    { "until": { "selected": null, "query": "pipeline" } },
+    { "expect": { "selector": ".su-list__count", "text": "^1 break$" } },
+    { "until": { "loaded": true }, "timeout": 30000 }
+  ]
+}
