@@ -1,0 +1,23 @@
+{
+  "schema": "factory-drive/1",
+  "name": "autopilot",
+  "description": "Twenty seeded presses on the season bar, map controls, list and card at desktop size; nothing may throw or log an error.",
+  "kind": "regression",
+  "viewport": "desktop",
+  "seed": 11,
+  "clock": { "at": "2026-12-20T09:00:00Z", "mode": "fixed" },
+  "network": {
+    "fixtures": {
+      "https://tiles.openfreemap.org/planet": "openfreemap-planet.tilejson",
+      "https://tiles.openfreemap.org/planet/**": "openfreemap-empty.pbf",
+      "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/**": "dem-terrarium-4000m.png"
+    }
+  },
+  "steps": [
+    { "wait": ".maplibregl-canvas", "timeout": 30000 },
+    { "until": { "loaded": true }, "timeout": 30000 },
+    { "autopilot": { "actions": 20, "settle": 300 } },
+    { "until": { "loaded": true }, "timeout": 30000, "note": "a theme switch reloads the style" },
+    { "state": { "month": { "between": [0, 12] }, "visible": { "gte": 0 } } }
+  ]
+}

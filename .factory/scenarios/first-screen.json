@@ -1,0 +1,31 @@
+{
+  "schema": "factory-drive/1",
+  "name": "first-screen",
+  "description": "On a phone in December the globe draws over the Pacific with the season bar, map controls and the list of all 131 breaks.",
+  "kind": "regression",
+  "viewport": "phone",
+  "seed": 1,
+  "clock": { "at": "2026-12-20T09:00:00Z", "mode": "fixed" },
+  "network": {
+    "fixtures": {
+      "https://tiles.openfreemap.org/planet": "openfreemap-planet.tilejson",
+      "https://tiles.openfreemap.org/planet/**": "openfreemap-empty.pbf",
+      "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/**": "dem-terrarium-4000m.png"
+    }
+  },
+  "steps": [
+    { "wait": ".maplibregl-canvas", "timeout": 30000 },
+    { "until": { "loaded": true, "month": 12, "selected": null, "region": "all" }, "timeout": 30000, "note": "the clock says December" },
+    { "expect": { "selector": "#brand-line", "text": "^131 breaks worth crossing an ocean for$" } },
+    { "expect": { "selector": ".su-season__summary", "text": "49 of 131 breaks in season in December" } },
+    { "expect": { "selector": ".su-season__month", "count": 13 } },
+    { "expect": { "selector": ".su-season__month[aria-pressed=true]", "text": "^D$" } },
+    { "expect": "role=button[name='Zoom in']" },
+    { "expect": "role=button[name='Zoom out']" },
+    { "expect": "role=button[name='Whole world']" },
+    { "expect": "#spot-search" },
+    { "expect": { "selector": ".su-list__count", "text": "^131 breaks$" } },
+    { "state": { "visible": 131, "zoom": { "between": [1.2, 1.3] }, "center": { "near": [-150, 12], "within_m": 300000 } } },
+    { "screenshot": "globe" }
+  ]
+}

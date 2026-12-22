@@ -1,0 +1,16 @@
+{
+  "tilejson": "3.0.0",
+  "name": "OpenFreeMap planet (fixture: empty tiles)",
+  "attribution": "\u00a9 OpenMapTiles \u00a9 OpenStreetMap contributors",
+  "minzoom": 0,
+  "maxzoom": 14,
+  "bounds": [
+    -180,
+    -85.0511,
+    180,
+    85.0511
+  ],
+  "tiles": [
+    "https://tiles.openfreemap.org/planet/fixture/{z}/{x}/{y}.pbf"
+  ]
+}
